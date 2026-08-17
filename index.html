@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#08050f">
+<title>For Shaanu. 🩷</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600&display=swap');
+
+:root{
+  --bg:#08050f; --bg2:#12091c; --pink:#ff9fca; --pink2:#ffd1e5;
+  --muted:#b9aaba; --glass:rgba(255,255,255,.065);
+  --line:rgba(255,190,220,.18); --shadow:0 24px 80px rgba(0,0,0,.42);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0; color:#fff7fc; background:
+  radial-gradient(circle at 20% 10%, rgba(174,74,145,.18), transparent 32rem),
+  radial-gradient(circle at 80% 40%, rgba(83,65,170,.12), transparent 30rem),
+  linear-gradient(180deg,var(--bg),#0b0613 45%,#09050f);
+  font-family:"DM Sans",system-ui,sans-serif; overflow-x:hidden;
+}
+body:before{
+  content:""; position:fixed; inset:0; pointer-events:none; opacity:.5;
+  background-image:
+    radial-gradient(1px 1px at 10% 18%,#fff,transparent),
+    radial-gradient(1px 1px at 32% 72%,#fff,transparent),
+    radial-gradient(1px 1px at 70% 20%,#fff,transparent),
+    radial-gradient(1px 1px at 88% 68%,#fff,transparent),
+    radial-gradient(1px 1px at 54% 44%,#fff,transparent),
+    radial-gradient(1px 1px at 18% 88%,#fff,transparent);
+  background-size: 310px 260px;
+}
+main{position:relative}
+section{padding:90px 20px; max-width:1050px; margin:auto}
+.hero{
+  min-height:100svh; display:grid; place-items:center; text-align:center;
+  padding:30px 22px; position:relative; overflow:hidden;
+}
+.moon{
+  position:absolute; width:190px; height:190px; border-radius:50%;
+  right:8%; top:11%; background:radial-gradient(circle at 35% 30%,#fff8fc,#ffddec 55%,#dba5cb);
+  box-shadow:0 0 70px rgba(255,210,235,.3); opacity:.9;
+}
+.hero-content{position:relative; z-index:2; max-width:760px}
+.kicker{letter-spacing:.25em; text-transform:uppercase; color:var(--pink); font-size:.72rem}
+h1,h2,h3,.quote{font-family:"Cormorant Garamond",serif}
+h1{font-size:clamp(4rem,17vw,8.5rem); line-height:.8; margin:25px 0}
+h2{font-size:clamp(2.7rem,9vw,5rem); line-height:.9; margin:0 0 22px}
+h3{font-size:2rem; margin:0 0 12px}
+.lede{color:#eadbe5; font-size:1rem; line-height:1.8; max-width:650px; margin:0 auto}
+.btn{
+  display:inline-flex; align-items:center; gap:9px; margin-top:30px;
+  padding:14px 19px; border:1px solid var(--line); border-radius:999px;
+  color:white; text-decoration:none; background:rgba(255,150,195,.11);
+  backdrop-filter:blur(14px); transition:.25s;
+}
+.btn:hover{transform:translateY(-2px); background:rgba(255,150,195,.18)}
+.season{display:flex; gap:12px; align-items:center; color:var(--pink); letter-spacing:.18em; text-transform:uppercase; font-size:.72rem; margin-bottom:18px}
+.season:after{content:""; height:1px; flex:1; background:var(--line)}
+.card{
+  background:linear-gradient(145deg,rgba(255,255,255,.075),rgba(255,255,255,.025));
+  border:1px solid var(--line); border-radius:26px; padding:25px;
+  box-shadow:var(--shadow); backdrop-filter:blur(18px); margin:18px 0;
+}
+.story{font-size:1.02rem; line-height:1.9; color:#eee2ea}
+.story p{margin:0 0 18px}
+.quote{font-size:clamp(1.8rem,6vw,3.2rem); line-height:1.05; color:var(--pink2); text-align:center; padding:20px 5px}
+.grid{display:grid; grid-template-columns:repeat(2,1fr); gap:16px}
+.love-card{cursor:pointer; min-height:190px; position:relative; overflow:hidden; transition:.3s}
+.love-card:hover{transform:translateY(-4px)}
+.love-card .num{color:var(--pink); font-size:.75rem; letter-spacing:.15em}
+.love-card .answer{max-height:0; overflow:hidden; opacity:0; transition:.45s}
+.love-card.open .answer{max-height:240px; opacity:1; margin-top:15px}
+.hint{color:var(--muted); font-size:.8rem; margin-top:20px}
+.dictionary{display:flex; flex-wrap:wrap; gap:10px}
+.word{padding:10px 13px; border:1px solid var(--line); border-radius:999px; background:rgba(255,150,195,.07); color:#ffdbea}
+.photo-grid{display:grid; grid-template-columns:repeat(2,1fr); gap:12px}
+.photo{
+  width:100%; aspect-ratio:4/5; object-fit:cover; border-radius:20px;
+  border:1px solid var(--line); box-shadow:0 14px 45px rgba(0,0,0,.35);
+}
+.photo:nth-child(2){transform:translateY(25px)}
+.photo:nth-child(5){transform:translateY(18px)}
+.song{display:grid; grid-template-columns:90px 1fr; gap:20px; align-items:center}
+.song-num{
+  width:90px;height:90px;border-radius:50%; display:grid;place-items:center;
+  border:1px solid var(--line); color:var(--pink); background:rgba(255,150,195,.07);
+  font-family:"Cormorant Garamond",serif; font-size:1.7rem;
+}
+.song p{color:#d8c9d3; line-height:1.7; margin:0}
+.final{text-align:center; padding-bottom:120px}
+.final-message{max-width:700px;margin:30px auto;color:#e9dce5;line-height:1.9;font-size:1.03rem}
+.end{font-family:"Cormorant Garamond",serif;font-size:clamp(2rem,7vw,4rem);color:var(--pink2);margin-top:50px}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .8s ease,transform .8s ease}
+.reveal.visible{opacity:1;transform:none}
+footer{text-align:center;color:#806d7c;font-size:.75rem;padding:0 20px 35px}
+@media(max-width:650px){
+  section{padding:75px 17px}
+  .grid{grid-template-columns:1fr}
+  .moon{width:130px;height:130px;right:-15px;top:8%}
+  .photo-grid{gap:9px}
+  .photo{border-radius:16px}
+  .song{grid-template-columns:65px 1fr;gap:15px}
+  .song-num{width:65px;height:65px;font-size:1.4rem}
+}
+</style>
+</head>
+<body>
+<main>
+  <section class="hero">
+    <div class="moon"></div>
+    <div class="hero-content reveal">
+      <h1>For Shaanu. 🩷</h1>
+      <p class="lede">Because apparently one lifetime of messages, memories, inside jokes and “ayyyyyyyyyyyyyyyy” wasn't enough.</p>
+      <a class="btn" href="#season-one">Enter our little universe →</a>
+    </div>
+  </section>
+
+  <section id="season-one" class="reveal">
+    <div class="season">Season One</div>
+    <h2>And then, boom.</h2>
+    <div class="card story">
+      <p>I posted a story of me showing my abs and then, boom, I got a story from a grol from my same apartment.</p>
+      <p>We started talking. All the words might sound weird or improper to other people because they're part of our inside vocabulary.</p>
+      <p>We got along a tiny bit. But a relationship cannot have just tiny bits, right?</p>
+      <p>She kinda dumped me because she still hadn't moved on from her ex.</p>
+      <p>Then came a no-contact phase.</p>
+      <p>But no matter what, we kept seeing each other at the most random times.</p>
+      <p>Eventually we decided to give it a proper shot.</p>
+      <p><strong>Since then, I've been with my baby.</strong></p>
+      <p>There have also been relationship-ending-level hardships involving people around us. Despite everything, we've fought through every obstacle.</p>
+      <p>We're working on ourselves so that each other can have the best versions of us.</p>
+    </div>
+    <div class="quote">“We'll make sure we work tf out.”</div>
+  </section>
+
+  <section class="reveal">
+    <div class="season">The little evidence</div>
+    <h2>PHOTO 01 → 08</h2>
+    <p class="lede" style="text-align:left;margin:0 0 25px">Eight little pieces of us. In the order they were sent. No explanations invented. Just us.</p>
+    <div class="photo-grid">
+      <img class="photo" src="photos/photo-01.jpg" alt="PHOTO 01">
+      <img class="photo" src="photos/photo-02.jpg" alt="PHOTO 02">
+      <img class="photo" src="photos/photo-03.jpg" alt="PHOTO 03">
+      <img class="photo" src="photos/photo-04.jpg" alt="PHOTO 04">
+      <img class="photo" src="photos/photo-05.jpg" alt="PHOTO 05">
+      <img class="photo" src="photos/photo-06.jpg" alt="PHOTO 06">
+      <img class="photo" src="photos/photo-07.jpg" alt="PHOTO 07">
+      <img class="photo" src="photos/photo-08.jpg" alt="PHOTO 08">
+    </div>
+  </section>
+
+  <section class="reveal">
+    <div class="season">Season Two</div>
+    <h2>The shmolllest things.</h2>
+    <div class="card story">
+      <p>Sitting together in the park under the moonlight, in the cold breeze. She was staring at the moon and I was staring at my moon. 😭❤️</p>
+      <p>When her mom wouldn't let her go downstairs because she had exams. I used to sit on a swing below her balcony and we'd laugh so much.</p>
+      <p>She used to throw things at me. I collected those things and kept them in a secret spot in my house where all her belongings and everything that reminds me of her are kept.</p>
+      <p>For my birthday she wrote me a letter dipped in coffee and burnt the edges so it looked vintage, because she knows I'm a vintage person. 😭</p>
+      <p>She put the letter inside a shmol black bag with her favourite scent sprayed on the bag. She also put lots of flowers in it that she picked for me.</p>
+    </div>
+    <div class="quote">“It's not the significant ones. It's the shmolllest moments that matter the most and hold the sentimental value the most.”</div>
+    <div class="card story">
+      <p>Her daily goodmorning texts with lots of love made my mornings so pleasant.</p>
+      <p>Her goodnight texts made me sleep sho sho well.</p>
+      <p>The inside jokes. Her making fun of my stutters. Me admiring her face while she laughs with such a beautiful face.</p>
+    </div>
+  </section>
+
+  <section class="reveal">
+    <div class="season">Five Things</div>
+    <h2>I love about her.</h2>
+    <p class="hint">Tap a card. Obviously she had to make this interactive too.</p>
+    <div class="grid">
+      <div class="card love-card"><div class="num">01</div><h3>The little look</h3><div class="answer">The way she looks up like a toddler when she smiles.</div></div>
+      <div class="card love-card"><div class="num">02</div><h3>The fake beef</h3><div class="answer">The way she covers her nose when she's tryna beef with me so that she can cover her beautiful ahh smile.</div></div>
+      <div class="card love-card"><div class="num">03</div><h3>Houhhh.</h3><div class="answer">The way she houhs me.</div></div>
+      <div class="card love-card"><div class="num">04</div><h3>Babys.</h3><div class="answer">The way she babys me whenever I need it.</div></div>
+      <div class="card love-card" style="grid-column:1/-1"><div class="num">05</div><h3>Just… her.</h3><div class="answer">The way she's the most admirable person on this fucking planet — she's the most immature and mature person at the same time and sees things so deeply and undeeply at the same fucking time.</div></div>
+    </div>
+  </section>
+
+  <section class="reveal">
+    <div class="season">Our dictionary</div>
+    <h2>Things that make sense only here.</h2>
+    <div class="card dictionary">
+      <span class="word">Ayyyyyyyyyyyyyyy, she's my entire lyf🩷.</span>
+      <span class="word">The world would be such a quite place if it weren't for her😭.</span>
+      <span class="word">My $H∆∆NU papa🥺.</span>
+      <span class="word">You keep giving me butterflies man✨🦋✨.</span>
+      <span class="word">My sleep cuterrr athooooooooooooo.</span>
+      <span class="word">Aiyoooooooooo houhhh.</span>
+    </div>
+  </section>
+
+  <section class="reveal">
+    <div class="season">The soundtrack of us</div>
+    <h2>Five songs. Five little timelines.</h2>
+    <div class="card song"><div class="song-num">01</div><div><h3>CHAMPAGNE COAST</h3><p>This reminds me of our first lil one-month anniversary when we were still figuring things out. It reminds me of spending time with her and building the connection with her.</p></div></div>
+    <div class="card song"><div class="song-num">02</div><div><h3>OPEN ARMS</h3><p>She introduced this song to me. It became the song I liked the most from our Spotify Jam. 😭 We would sit in the garden listening to this song while staring at each other.</p></div></div>
+    <div class="card song"><div class="song-num">03</div><div><h3>EVERY BREATH YOU TAKE</h3><p>This was when we finally figured everything out. Whenever I woke on the Indhira Canteen road, I used to listen to this while thinking about her. This was when we properly became partners.</p></div></div>
+    <div class="card song"><div class="song-num">04</div><div><h3>HEY YA</h3><p>This represents the peak of our relationship. Constant messages. Constant meetings. Everything was constant and uphill. This song specifically reminds me of January 10th when we saw the night sky and buildings from the top of the apartment.</p></div></div>
+    <div class="card song"><div class="song-num">05</div><div><h3>ANCHOR</h3><p>Another song she shared with me. This song understimulates me. It was the last song that reminded me of her before June 11th. 🥺</p></div></div>
+  </section>
+
+  <section class="final reveal">
+    <div class="season">Season Three</div>
+    <h2>Us.</h2>
+    <div class="card final-message">
+      <p>No matter what hardships me or she'll have to face, we'll face it together.</p>
+      <p>We'll make sure we'll work tf out.</p>
+      <p>And all I need is her.</p>
+      <p>Cuz she's my end goal, I wanna build a family with her and I wanna succeed with her.</p>
+      <p>This might sound way too infactuative of me cuz I'm just a 17 year old but trust me.</p>
+      <p>I mean every single thing that I say.</p>
+      <p><strong>I love her.</strong></p>
+    </div>
+    <div class="end">Ayyyyyyyyyyyyyyy, she's my entire lyf. 🩷</div>
+  </section>
+</main>
+<footer>made for one very specific person. 🌙</footer>
+<script>
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(e => { if(e.isIntersecting) e.target.classList.add('visible'); });
+},{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+
+document.querySelectorAll('.love-card').forEach(card=>{
+  card.addEventListener('click',()=>card.classList.toggle('open'));
+});
+</script>
+</body>
+</html>
